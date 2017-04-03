@@ -5,7 +5,7 @@ Experience JSON file format
 	"id": "http://aestheticodes.appspot.com/experience/4c758e29-0759-4583-a0d4-71ee692b7f86",
 	"name": "Experience Name",
 	"description": "Experience Description",
-	"image": "https://aestheticodes.appspot.com/image/4b33ca9be1356c10dbc746ce2cb7d0a867f7a587ec2618536a3f047fc2aa4892",
+	"image": "https://image.com/image",
 	"author": "Kevin Glover",
 	"actions": [
 		{
