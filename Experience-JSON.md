@@ -6,7 +6,6 @@ Experience JSON file format
 	"name": "Experience Name",
 	"description": "Experience Description",
 	"image": "https://aestheticodes.appspot.com/image/4b33ca9be1356c10dbc746ce2cb7d0a867f7a587ec2618536a3f047fc2aa4892",
-	"icon": "http://www.wornchaos.org/experiences/uk.ac.horizon.aestheticodes.default.png",
 	"author": "Kevin Glover",
 	"actions": [
 		{
@@ -30,7 +29,6 @@ Experience JSON file format
 * name - name of experience
 * description - description of experience
 * image - url of image
-* icon - url of icon
 * author - name of author
 * actions - list of actions
 * availabilities - list of object used to 
