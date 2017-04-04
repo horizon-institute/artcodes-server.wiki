@@ -4,7 +4,7 @@ Most API calls require an [OAuth access token](https://developers.google.com/ide
 
 TODO How to get & use oauth token
 
-## API Calls
+## API
 
 ### GET https://aestheticodes.appspot.com/recommended?lat=52.951913&lon=-1.186150
 
