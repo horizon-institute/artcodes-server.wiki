@@ -66,7 +66,7 @@ Delete an experience. Needs to be owner of the experience.
 
 ### PUT https://aestheticodes.appspot.com/experience/_experience_id_
 
-Edit an experience. Needs to be owner of the experience.
+Update an experience. Needs to be owner of the experience.
 
 ### POST https://aestheticodes.appspot.com/experience
 
