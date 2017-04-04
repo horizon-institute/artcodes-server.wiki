@@ -1,15 +1,14 @@
 ## OAuth
 
-Most API calls require an [OAuth access token](https://developers.google.com/identity/protocols/OAuth2). Once obtained add the token to a call a
-Authorizaton="Bearer <token>"
+Most API calls require an [OAuth access token](https://developers.google.com/identity/protocols/OAuth2). Once obtained add the token to the Authorization header as "Bearer _token_"
 
-TODO How to get & use
+TODO How to get & use oauth token
 
 ## API Calls
 
 ### GET https://aestheticodes.appspot.com/recommended
 
-Login not required.
+Return a Authentication not required.
 
 ### GET https://aestheticodes.appspot.com/experiences 
 
@@ -36,16 +35,15 @@ Returns a json object containing a list of experience ids of experiences that ma
 
 ### GET https://aestheticodes.appspot.com/experience/_experience_id_?format=json
 
-Returns a [json object](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) containing an experience.
+Returns a [json object](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) containing an experience. Without format=json, will return a html page with links to install the apps.
 
+### DELETE https://aestheticodes.appspot.com/experience/_experience id_
 
-### DELETE https://aestheticodes.appspot.com/experience/_experience_id_
+Delete an experience. Needs to be owner of the experience.
 
-Delete an experience. Need to be owner of the experience.
+### PUT https://aestheticodes.appspot.com/experience/_experience id_
 
-### PUT https://aestheticodes.appspot.com/experience/_experience_id_
-
-Edit an experience. Need to be owner of the experience.
+Edit an experience. Needs to be owner of the experience.
 
 ### POST https://aestheticodes.appspot.com/experience
 
