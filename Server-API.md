@@ -9,13 +9,30 @@ TODO How to get & use
 
 ### GET https://aestheticodes.appspot.com/recommended
 
+Login not required.
+
 ### GET https://aestheticodes.appspot.com/experiences 
 
 Returns a json object containing a list of experience ids. 
 
-### GET https://aestheticodes.appspot.com/search
+```json
+[
+"http://aestheticodes.appspot.com/experience/c161004c-1161-4a79-a9bb-b537bf1909d4",
+"http://aestheticodes.appspot.com/experience/93350b2c-29bb-49c9-9c13-af363f91a349"
+]
+```
 
-Returns a json object containing a list of experience ids. 
+### GET https://aestheticodes.appspot.com/search?q=test
+
+Returns a json object containing a list of experience ids of experiences that match the search terms. Authentication not required.
+* q - the search terms
+
+```json
+[
+"http://aestheticodes.appspot.com/experience/c161004c-1161-4a79-a9bb-b537bf1909d4",
+"http://aestheticodes.appspot.com/experience/93350b2c-29bb-49c9-9c13-af363f91a349"
+]
+```
 
 ### GET https://aestheticodes.appspot.com/experience/_experience_id_?format=json
 
