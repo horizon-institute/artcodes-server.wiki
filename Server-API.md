@@ -58,7 +58,7 @@ Returns a json object containing a list of experience ids of experiences owned b
 
 ### GET https://aestheticodes.appspot.com/experience/_experience_id_?format=json
 
-Returns the [json](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) of the experience. Without format=json, will return a html page with links to install the apps.
+Returns the [json](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) of the experience. Without format=json, will return a html page with links to install the apps. Authentication not required.
 
 ### DELETE https://aestheticodes.appspot.com/experience/_experience_id_
 
