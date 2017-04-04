@@ -45,6 +45,11 @@ Experience JSON file format
 
 ## Availability
 If the availability list is empty, the experience is considered unlisted. It can still be found by url, but won't appear in searches and won't be recommended.
-Each availability restricts when are where the experience is available.
+Each availability specifies a place and time when that experience is public. All properties are optional, with a completely empty availability meaning that the experiences is available anywhere at any time.
 * start - the experience is available from this date
 * end - the experience is available to this date
+* lat - latitude. Used to determine if the user is near the experience
+* lon - longitude. Used to determine if the user is near the experience
+* name - human-readable name of the location
+* address - location address
+
