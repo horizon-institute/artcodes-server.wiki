@@ -33,7 +33,7 @@ Returns a json object containing a list of experience ids of experiences that ma
 ]
 ```
 
-### GET https://aestheticodes.appspot.com/experience/`experienceid`format=json
+### GET https://aestheticodes.appspot.com/experience/experienceid?format=json
 
 Returns a [json object](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) containing an experience. Without format=json, will return a html page with links to install the apps.
 
