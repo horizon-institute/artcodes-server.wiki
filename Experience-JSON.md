@@ -33,7 +33,7 @@ Experience JSON file format
 * icon - url of icon
 * author - name of author
 * actions - list of actions, see below
-* availabilities - list of object used to 
+* availabilities - list of availabilities, see below
 
 ## Actions
 * name - name of action
