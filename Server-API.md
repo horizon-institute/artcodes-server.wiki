@@ -32,17 +32,6 @@ Lists of recommended Artcodes, grouped into popular, nearby and featured. Lat an
 }
 ```
 
-### GET https://aestheticodes.appspot.com/experiences 
-
-Returns a json object containing a list of experience ids. 
-
-```json
-[
-"http://aestheticodes.appspot.com/experience/c161004c-1161-4a79-a9bb-b537bf1909d4",
-"http://aestheticodes.appspot.com/experience/93350b2c-29bb-49c9-9c13-af363f91a349"
-]
-```
-
 ### GET https://aestheticodes.appspot.com/search?q=test
 
 Returns a json object containing a list of experience ids of experiences that match the search terms. Authentication not required.
@@ -55,9 +44,21 @@ Returns a json object containing a list of experience ids of experiences that ma
 ]
 ```
 
+
+### GET https://aestheticodes.appspot.com/experiences 
+
+Returns a json object containing a list of experience ids of experiences owned by the requesting user. 
+
+```json
+[
+"http://aestheticodes.appspot.com/experience/c161004c-1161-4a79-a9bb-b537bf1909d4",
+"http://aestheticodes.appspot.com/experience/93350b2c-29bb-49c9-9c13-af363f91a349"
+]
+```
+
 ### GET https://aestheticodes.appspot.com/experience/_experience_id_?format=json
 
-Returns a [json object](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) containing an experience. Without format=json, will return a html page with links to install the apps.
+Returns the [json](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) of the experience. Without format=json, will return a html page with links to install the apps.
 
 ### DELETE https://aestheticodes.appspot.com/experience/_experience_id_
 
@@ -69,8 +70,4 @@ Edit an experience. Needs to be owner of the experience.
 
 ### POST https://aestheticodes.appspot.com/experience
 
-Create a new experience
-
-### POST https://aestheticodes.appspot.com/interaction 
-
-
+Create a new experience. Returns the [json](https://github.com/horizon-institute/artcodes-server/wiki/Experience-JSON) of the new experience.
